@@ -11,10 +11,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#fdf7f4; --bg2:#fffaf7; --panel:#ffffff; --panel2:#fbeef0;
-    --line:#f0dde1; --line2:#e3c6cd;
-    --cream:#472a33; --muted:#8a6570; --faint:#b08d96;
-    --brass:#b85c74; --brass2:#a34a62; --brass-ink:#ffffff; --gold:#c9a06c;
+    --bg:#fbf3ec; --bg2:#fffaf7; --panel:#ffffff; --panel2:#fbeef0;
+    --line:#ecd9c8; --line2:#e3c6cd;
+    --cream:#2b1d16; --muted:#7a5f4d; --faint:#a68a72;
+    --brass:#a97c3f; --brass2:#8a6428; --brass-ink:#ffffff; --gold:#c9a06c;
     --red:#b3402e; --green:#2e8b57; --wa:#075e54; --wa2:#128c7e; --wa-bg:#0b141a; --wa-bubble:#005c4b; --wa-in:#1f2c34;
     --radius:16px;
   }
@@ -22,7 +22,7 @@
   html{-webkit-text-size-adjust:100%}
   body{
     margin:0; background:
-      radial-gradient(900px 500px at 85% -10%, rgba(184,92,116,.13), transparent 60%),
+      radial-gradient(900px 500px at 85% -10%, rgba(169,124,63,.13), transparent 60%),
       radial-gradient(700px 500px at -10% 110%, rgba(201,160,108,.16), transparent 60%),
       var(--bg);
     color:var(--cream); font-family:"Jost",system-ui,sans-serif;
@@ -36,7 +36,7 @@
   .shell{max-width:1080px;margin:0 auto;padding:18px 16px 8px}
   .topbar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
   .brand{display:flex;gap:12px;align-items:center;min-width:0}
-  .brand .mark{width:46px;height:46px;flex:0 0 auto;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;background:#fff0f3;font-family:"Playfair Display",serif;font-size:22px;font-weight:700;color:var(--brass2)}
+  .brand .mark{width:46px;height:46px;flex:0 0 auto;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;background:#f7ead9;font-family:"Playfair Display",serif;font-size:22px;font-weight:700;color:var(--brass2)}
   .brand h1{font-family:"Playfair Display",serif;font-weight:600;font-size:28px;letter-spacing:.5px;margin:0;line-height:1.05}
   .brand h1 span{color:var(--brass2)}
   .brand p{margin:3px 0 0;color:var(--muted);font-size:12.5px;letter-spacing:.4px}
@@ -60,7 +60,7 @@
 
   /* ---------- phone ---------- */
   .phone-wrap{display:flex;justify-content:center}
-  .phone{width:min(412px,100%);background:#2b1a20;border:1px solid var(--line2);border-radius:42px;padding:10px;box-shadow:0 30px 70px rgba(71,42,51,.28)}
+  .phone{width:min(412px,100%);background:#2b1a20;border:1px solid var(--line2);border-radius:42px;padding:10px;box-shadow:0 30px 70px rgba(43,29,22,.28)}
   .screen{background:var(--bg2);border-radius:34px;overflow:hidden;display:flex;flex-direction:column;min-height:640px;max-height:820px}
   .notch{height:26px;display:grid;place-items:center;background:#2b1a20}
   .notch i{width:110px;height:18px;background:#000;border-radius:0 0 12px 12px;display:block}
@@ -70,7 +70,7 @@
   .scroll::-webkit-scrollbar{width:0}
 
   .shop-head{text-align:center;padding:8px 0 4px}
-  .shop-head .mark{width:74px;height:74px;margin:0 auto;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#ffffff,#fbe3e8);font-family:"Playfair Display",serif;font-size:36px;font-weight:700;color:var(--brass2)}
+  .shop-head .mark{width:74px;height:74px;margin:0 auto;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#ffffff,#f3e3cf);font-family:"Playfair Display",serif;font-size:36px;font-weight:700;color:var(--brass2)}
   .shop-head h2{font-family:"Playfair Display",serif;font-weight:600;font-size:37px;letter-spacing:.5px;margin:12px 0 0;line-height:1.1}
   .shop-head h2 span{color:var(--brass2)}
   .shop-head .sub{color:var(--muted);font-size:13px;margin-top:5px}
@@ -86,7 +86,7 @@
 
   .svc{display:flex;gap:14px;width:100%;text-align:left;background:var(--panel);border:1.5px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:10px;color:var(--cream);align-items:center;min-height:44px}
   .svc:hover{border-color:var(--line2)}
-  .svc.sel{border-color:var(--brass);background:linear-gradient(180deg,rgba(184,92,116,.12),rgba(184,92,116,.04))}
+  .svc.sel{border-color:var(--brass);background:linear-gradient(180deg,rgba(169,124,63,.12),rgba(169,124,63,.04))}
   .svc .ic{width:46px;height:46px;flex:0 0 auto;border-radius:12px;background:var(--panel2);border:1px solid var(--line);display:grid;place-items:center;color:var(--brass2)}
   .svc .grow{flex:1;min-width:0}
   .svc .name{font-weight:800;font-size:16px}
@@ -100,7 +100,7 @@
   .day{border:1.5px solid var(--line);background:var(--panel);color:var(--cream);border-radius:12px;padding:9px 2px 8px;text-align:center;min-height:58px}
   .day small{display:block;color:var(--faint);font-size:10.5px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
   .day b{display:block;font-size:17px;margin-top:2px}
-  .day.sel{border-color:var(--brass);background:rgba(184,92,116,.14)}
+  .day.sel{border-color:var(--brass);background:rgba(169,124,63,.14)}
   .day.sel small{color:var(--brass2)}
   .day:disabled{opacity:.38;cursor:not-allowed}
   .day .closed{display:block;font-size:9px;color:var(--faint);margin-top:1px}
@@ -144,7 +144,7 @@
   .prof-list{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
   .prof-chip{min-height:46px;padding:9px 15px;border-radius:999px;border:1.5px solid var(--line2);background:var(--panel);color:var(--cream);font-weight:600;font-size:14px;text-align:left}
   .prof-chip small{display:block;color:var(--faint);font-size:11.5px;font-weight:500}
-  .prof-chip.sel{border-color:var(--brass);background:rgba(184,92,116,.12);color:var(--brass2)}
+  .prof-chip.sel{border-color:var(--brass);background:rgba(169,124,63,.12);color:var(--brass2)}
   .prof-chip.sel small{color:var(--muted)}
   .pix-box{background:var(--panel);border:1.5px solid var(--gold);border-radius:var(--radius);padding:18px 16px;margin-bottom:16px;text-align:center}
   .pix-box .pix-lbl{color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.4px;text-transform:uppercase}
@@ -178,7 +178,7 @@
   .oday small{display:block;color:var(--faint);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
   .oday b{display:block;font-size:15px;margin-top:2px}
   .oday em{display:block;font-style:normal;color:var(--brass2);font-size:11.5px;margin-top:2px}
-  .oday.sel{border-color:var(--brass);background:rgba(184,92,116,.13)}
+  .oday.sel{border-color:var(--brass);background:rgba(169,124,63,.13)}
   .oday:disabled{opacity:.38;cursor:not-allowed}
 
   .agenda{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden}
@@ -193,13 +193,13 @@
   .row-item .who{font-weight:800;font-size:15.5px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
   .row-item .what{color:var(--muted);font-size:13.5px;margin-top:3px;line-height:1.5}
   .row-item.free .who{color:var(--faint);font-weight:600}
-  .row-item.blocked{background:repeating-linear-gradient(45deg,transparent 0 12px,rgba(184,92,116,.06) 12px 24px)}
+  .row-item.blocked{background:repeating-linear-gradient(45deg,transparent 0 12px,rgba(169,124,63,.06) 12px 24px)}
   .row-item.blocked .who{color:var(--muted)}
   .row-item.is-new{animation:flash 2.2s ease}
-  @keyframes flash{0%,60%{background:rgba(184,92,116,.20)}100%{background:transparent}}
+  @keyframes flash{0%,60%{background:rgba(169,124,63,.20)}100%{background:transparent}}
   .chip{font-size:10.5px;font-weight:800;letter-spacing:.5px;padding:3px 9px;border-radius:999px;text-transform:uppercase}
   .chip.ok{background:rgba(46,139,87,.18);color:#2e8b57;border:1px solid rgba(46,139,87,.45)}
-  .chip.wait{background:rgba(184,92,116,.14);color:var(--brass2);border:1px solid rgba(184,92,116,.45)}
+  .chip.wait{background:rgba(169,124,63,.14);color:var(--brass2);border:1px solid rgba(169,124,63,.45)}
   .chip.done{background:var(--panel2);color:var(--muted);border:1px solid var(--line2)}
   .chip.bad{background:rgba(179,64,46,.16);color:#b3402e;border:1px solid rgba(179,64,46,.5)}
   .chip.src{background:transparent;color:var(--faint);border:1px solid var(--line);text-transform:none;letter-spacing:0;font-weight:600}
@@ -228,7 +228,7 @@
   .dash-note b{color:var(--muted)}
   .dash-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
   .kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
-  .kpi.hero{border-color:rgba(184,92,116,.55);background:linear-gradient(180deg,rgba(184,92,116,.13),rgba(184,92,116,.03))}
+  .kpi.hero{border-color:rgba(169,124,63,.55);background:linear-gradient(180deg,rgba(169,124,63,.13),rgba(169,124,63,.03))}
   .kpi .lbl{color:var(--muted);font-size:12.5px;font-weight:700}
   .kpi b{display:block;font-size:26px;line-height:1.1;margin-top:5px}
   .kpi.hero b{color:var(--brass2);font-size:29px}
@@ -242,10 +242,10 @@
   .chart{display:flex;align-items:flex-end;gap:10px;height:190px}
   .chart .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
   .chart .val{font-size:12.5px;font-weight:800;color:var(--cream);white-space:nowrap;margin-bottom:6px}
-  .chart .bar{width:100%;max-width:58px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#e6bcc7,#d69dab);border:1px solid rgba(184,92,116,.35);border-bottom:0;min-height:6px}
+  .chart .bar{width:100%;max-width:58px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#e6bcc7,#d69dab);border:1px solid rgba(169,124,63,.35);border-bottom:0;min-height:6px}
   .chart .col.best .bar{background:linear-gradient(180deg,var(--brass2),var(--brass));border-color:var(--brass2)}
   .chart .col.best .val{color:var(--brass2)}
-  .chart .col.today .bar{outline:2px solid rgba(71,42,51,.45);outline-offset:2px}
+  .chart .col.today .bar{outline:2px solid rgba(43,29,22,.45);outline-offset:2px}
   .chart-axis{display:flex;gap:10px;border-top:1px solid var(--line2);padding-top:9px}
   .chart-axis .col{flex:1;text-align:center;min-width:0}
   .chart-axis .dow{font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.4px}
@@ -286,7 +286,7 @@
   /* ---------- whatsapp ---------- */
   .wa-screen{background:var(--wa-bg);display:flex;flex-direction:column;min-height:640px;max-height:820px;border-radius:34px;overflow:hidden}
   .wa-head{background:#1f2c34;padding:12px 14px;display:flex;align-items:center;gap:11px}
-  .wa-head .avatar{width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 50% 35%,#ffffff,#fbe3e8);border:1.5px solid var(--gold);display:grid;place-items:center;flex:0 0 auto;font-family:"Playfair Display",serif;font-size:20px;font-weight:700;color:var(--brass2)}
+  .wa-head .avatar{width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 50% 35%,#ffffff,#f3e3cf);border:1.5px solid var(--gold);display:grid;place-items:center;flex:0 0 auto;font-family:"Playfair Display",serif;font-size:20px;font-weight:700;color:var(--brass2)}
   .wa-head .who{flex:1;min-width:0}
   .wa-head .who b{display:block;font-size:16px;color:#e9edef;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .wa-head .who span{font-size:12.5px;color:#8696a0}
@@ -322,7 +322,7 @@
   footer{max-width:1080px;margin:14px auto 0;padding:16px;border-top:1px solid var(--line);color:var(--faint);font-size:12.5px;line-height:1.65;text-align:center}
   footer b{color:var(--muted)}
 
-  .toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));transform:translate(-50%,80px);background:var(--cream);color:#fff7f4;font-weight:700;font-size:14px;padding:13px 20px;border-radius:999px;box-shadow:0 14px 40px rgba(71,42,51,.30);opacity:0;transition:.35s ease;z-index:50;max-width:92vw;text-align:center;pointer-events:none}
+  .toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));transform:translate(-50%,80px);background:var(--cream);color:#fff7f4;font-weight:700;font-size:14px;padding:13px 20px;border-radius:999px;box-shadow:0 14px 40px rgba(43,29,22,.30);opacity:0;transition:.35s ease;z-index:50;max-width:92vw;text-align:center;pointer-events:none}
   .toast.show{transform:translate(-50%,0);opacity:1}
 
   @media (max-width:640px){
@@ -339,6 +339,20 @@
     .row-item .time{flex-basis:50px;font-size:15px}
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+  /* fotos reais do estabelecimento */
+  .brand .mark,.shop-head .mark{overflow:hidden;padding:0}
+  .brand .mark img,.shop-head .mark img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+  .shop-cover{margin:2px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--line2)}
+  .shop-cover img{width:100%;height:190px;object-fit:cover;display:block}
+  .galeria{margin:16px 0 2px;text-align:left}
+  .galeria h3{font-size:12.5px;letter-spacing:.7px;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+  .galeria .faixa{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+  .galeria .faixa::-webkit-scrollbar{display:none}
+  .galeria figure{margin:0;flex:0 0 31%}
+  .galeria img{width:100%;height:104px;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:block}
+  .galeria figcaption{font-size:11px;color:var(--faint);margin-top:4px;line-height:1.35}
+  .fotos-nota{font-size:11px;color:var(--faint);margin-top:6px}
 </style>
 </head>
 <body>
@@ -346,9 +360,7 @@
 <div class="shell">
   <div class="topbar">
     <div class="brand">
-      <div class="mark" aria-hidden="true">
-        E
-      </div>
+      <div class="mark" aria-hidden="true"><img src="assets/perfil.jpg" alt="Foto de perfil real de Erika Hair Studio no Instagram @studioerikacostaa"></div>
       <div>
         <h1>Erika <span>Hair Studio</span></h1>
         <p>Protótipo Orbit Agenda · Studio Erika Costa · @studioerikacostaa · Jandira</p>
@@ -372,15 +384,14 @@
         <div class="screen">
           <div class="notch"><i></i></div>
           <div class="urlbar">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#b08d96" stroke-width="2.4"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#a68a72" stroke-width="2.4"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
             <span>agenda.orbitagenda.com.br/<b>erika-hair</b></span>
           </div>
           <div class="scroll" id="client-scroll">
 
+            <div class="shop-cover"><img src="assets/capa.jpg" alt="Interior real do Studio Erika Costa"></div>
             <div class="shop-head">
-              <div class="mark" aria-hidden="true">
-                E
-              </div>
+              <div class="mark" aria-hidden="true"><img src="assets/perfil.jpg" alt="Foto de perfil real de Erika Hair Studio no Instagram @studioerikacostaa"></div>
               <h2>Erika <span>Hair Studio</span></h2>
               <div class="sub">Studio Erika Costa · Vila Santa Rosa, Jandira · @studioerikacostaa</div>
               <div class="hours">Ter a sex · 9h às 19h &nbsp;|&nbsp; Sáb · 8h às 18h<br>Seg e dom · fechado<br>R. Elvira Simone Donega, 307</div>
@@ -389,6 +400,7 @@
               <svg width="16" height="16" viewBox="0 0 24 24" fill="#c9a06c"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
             </div>
 
+            <div class="galeria"><h3>Conheça a casa</h3><div class="faixa"><figure><img src="assets/galeria-1.jpg" alt="Hair contour · depois" loading="lazy"><figcaption>Hair contour · depois</figcaption></figure><figure><img src="assets/galeria-2.jpg" alt="Morena iluminada" loading="lazy"><figcaption>Morena iluminada</figcaption></figure><figure><img src="assets/galeria-3.jpg" alt="Equipe Erika Costa" loading="lazy"><figcaption>Equipe Erika Costa</figcaption></figure></div><div class="fotos-nota">Fotos reais do Instagram @studioerikacostaa.</div></div>
             <div class="steps" id="client-steps"><i class="on"></i><i></i><i></i><i></i></div>
 
             <!-- passo 1 -->
@@ -446,7 +458,7 @@
                 <div class="pix-lbl">Sinal de 15% via Pix</div>
                 <div class="pix-amount" id="pix-amount"></div>
                 <div class="pix-rest" id="pix-rest"></div>
-                <div class="pix-qr"><svg viewBox="0 0 100 100" fill="#472a33" role="img" aria-label="QR Code ilustrativo do Pix"><rect x="36" y="0" width="4" height="4"/><rect x="40" y="0" width="4" height="4"/><rect x="44" y="0" width="4" height="4"/><rect x="60" y="0" width="4" height="4"/><rect x="32" y="4" width="4" height="4"/><rect x="36" y="4" width="4" height="4"/><rect x="44" y="4" width="4" height="4"/><rect x="48" y="4" width="4" height="4"/><rect x="60" y="4" width="4" height="4"/><rect x="36" y="8" width="4" height="4"/><rect x="48" y="8" width="4" height="4"/><rect x="52" y="8" width="4" height="4"/><rect x="60" y="8" width="4" height="4"/><rect x="64" y="8" width="4" height="4"/><rect x="32" y="12" width="4" height="4"/><rect x="60" y="12" width="4" height="4"/><rect x="52" y="16" width="4" height="4"/><rect x="56" y="16" width="4" height="4"/><rect x="60" y="16" width="4" height="4"/><rect x="64" y="16" width="4" height="4"/><rect x="32" y="20" width="4" height="4"/><rect x="36" y="20" width="4" height="4"/><rect x="40" y="20" width="4" height="4"/><rect x="48" y="20" width="4" height="4"/><rect x="52" y="20" width="4" height="4"/><rect x="56" y="20" width="4" height="4"/><rect x="60" y="20" width="4" height="4"/><rect x="40" y="24" width="4" height="4"/><rect x="48" y="24" width="4" height="4"/><rect x="52" y="24" width="4" height="4"/><rect x="44" y="28" width="4" height="4"/><rect x="48" y="28" width="4" height="4"/><rect x="52" y="28" width="4" height="4"/><rect x="56" y="28" width="4" height="4"/><rect x="60" y="28" width="4" height="4"/><rect x="4" y="32" width="4" height="4"/><rect x="12" y="32" width="4" height="4"/><rect x="24" y="32" width="4" height="4"/><rect x="28" y="32" width="4" height="4"/><rect x="36" y="32" width="4" height="4"/><rect x="48" y="32" width="4" height="4"/><rect x="52" y="32" width="4" height="4"/><rect x="64" y="32" width="4" height="4"/><rect x="68" y="32" width="4" height="4"/><rect x="72" y="32" width="4" height="4"/><rect x="88" y="32" width="4" height="4"/><rect x="92" y="32" width="4" height="4"/><rect x="12" y="36" width="4" height="4"/><rect x="28" y="36" width="4" height="4"/><rect x="36" y="36" width="4" height="4"/><rect x="56" y="36" width="4" height="4"/><rect x="64" y="36" width="4" height="4"/><rect x="76" y="36" width="4" height="4"/><rect x="88" y="36" width="4" height="4"/><rect x="8" y="40" width="4" height="4"/><rect x="12" y="40" width="4" height="4"/><rect x="16" y="40" width="4" height="4"/><rect x="32" y="40" width="4" height="4"/><rect x="36" y="40" width="4" height="4"/><rect x="48" y="40" width="4" height="4"/><rect x="56" y="40" width="4" height="4"/><rect x="68" y="40" width="4" height="4"/><rect x="80" y="40" width="4" height="4"/><rect x="92" y="40" width="4" height="4"/><rect x="4" y="44" width="4" height="4"/><rect x="8" y="44" width="4" height="4"/><rect x="28" y="44" width="4" height="4"/><rect x="32" y="44" width="4" height="4"/><rect x="36" y="44" width="4" height="4"/><rect x="44" y="44" width="4" height="4"/><rect x="48" y="44" width="4" height="4"/><rect x="52" y="44" width="4" height="4"/><rect x="60" y="44" width="4" height="4"/><rect x="72" y="44" width="4" height="4"/><rect x="76" y="44" width="4" height="4"/><rect x="84" y="44" width="4" height="4"/><rect x="88" y="44" width="4" height="4"/><rect x="12" y="48" width="4" height="4"/><rect x="16" y="48" width="4" height="4"/><rect x="44" y="48" width="4" height="4"/><rect x="48" y="48" width="4" height="4"/><rect x="52" y="48" width="4" height="4"/><rect x="60" y="48" width="4" height="4"/><rect x="64" y="48" width="4" height="4"/><rect x="76" y="48" width="4" height="4"/><rect x="80" y="48" width="4" height="4"/><rect x="0" y="52" width="4" height="4"/><rect x="24" y="52" width="4" height="4"/><rect x="32" y="52" width="4" height="4"/><rect x="36" y="52" width="4" height="4"/><rect x="40" y="52" width="4" height="4"/><rect x="44" y="52" width="4" height="4"/><rect x="52" y="52" width="4" height="4"/><rect x="84" y="52" width="4" height="4"/><rect x="88" y="52" width="4" height="4"/><rect x="8" y="56" width="4" height="4"/><rect x="24" y="56" width="4" height="4"/><rect x="32" y="56" width="4" height="4"/><rect x="36" y="56" width="4" height="4"/><rect x="48" y="56" width="4" height="4"/><rect x="52" y="56" width="4" height="4"/><rect x="60" y="56" width="4" height="4"/><rect x="72" y="56" width="4" height="4"/><rect x="88" y="56" width="4" height="4"/><rect x="96" y="56" width="4" height="4"/><rect x="0" y="60" width="4" height="4"/><rect x="8" y="60" width="4" height="4"/><rect x="12" y="60" width="4" height="4"/><rect x="20" y="60" width="4" height="4"/><rect x="36" y="60" width="4" height="4"/><rect x="40" y="60" width="4" height="4"/><rect x="44" y="60" width="4" height="4"/><rect x="60" y="60" width="4" height="4"/><rect x="64" y="60" width="4" height="4"/><rect x="88" y="60" width="4" height="4"/><rect x="96" y="60" width="4" height="4"/><rect x="8" y="64" width="4" height="4"/><rect x="12" y="64" width="4" height="4"/><rect x="16" y="64" width="4" height="4"/><rect x="24" y="64" width="4" height="4"/><rect x="36" y="64" width="4" height="4"/><rect x="44" y="64" width="4" height="4"/><rect x="60" y="64" width="4" height="4"/><rect x="68" y="64" width="4" height="4"/><rect x="72" y="64" width="4" height="4"/><rect x="84" y="64" width="4" height="4"/><rect x="32" y="68" width="4" height="4"/><rect x="36" y="68" width="4" height="4"/><rect x="60" y="68" width="4" height="4"/><rect x="64" y="68" width="4" height="4"/><rect x="68" y="68" width="4" height="4"/><rect x="88" y="68" width="4" height="4"/><rect x="92" y="68" width="4" height="4"/><rect x="96" y="68" width="4" height="4"/><rect x="40" y="72" width="4" height="4"/><rect x="48" y="72" width="4" height="4"/><rect x="72" y="72" width="4" height="4"/><rect x="80" y="72" width="4" height="4"/><rect x="32" y="76" width="4" height="4"/><rect x="40" y="76" width="4" height="4"/><rect x="52" y="76" width="4" height="4"/><rect x="64" y="76" width="4" height="4"/><rect x="72" y="76" width="4" height="4"/><rect x="76" y="76" width="4" height="4"/><rect x="80" y="76" width="4" height="4"/><rect x="84" y="76" width="4" height="4"/><rect x="96" y="76" width="4" height="4"/><rect x="36" y="80" width="4" height="4"/><rect x="52" y="80" width="4" height="4"/><rect x="60" y="80" width="4" height="4"/><rect x="68" y="80" width="4" height="4"/><rect x="72" y="80" width="4" height="4"/><rect x="84" y="80" width="4" height="4"/><rect x="96" y="80" width="4" height="4"/><rect x="36" y="84" width="4" height="4"/><rect x="44" y="84" width="4" height="4"/><rect x="68" y="84" width="4" height="4"/><rect x="72" y="84" width="4" height="4"/><rect x="80" y="84" width="4" height="4"/><rect x="84" y="84" width="4" height="4"/><rect x="96" y="84" width="4" height="4"/><rect x="32" y="88" width="4" height="4"/><rect x="36" y="88" width="4" height="4"/><rect x="40" y="88" width="4" height="4"/><rect x="44" y="88" width="4" height="4"/><rect x="48" y="88" width="4" height="4"/><rect x="72" y="88" width="4" height="4"/><rect x="80" y="88" width="4" height="4"/><rect x="84" y="88" width="4" height="4"/><rect x="40" y="92" width="4" height="4"/><rect x="56" y="92" width="4" height="4"/><rect x="60" y="92" width="4" height="4"/><rect x="72" y="92" width="4" height="4"/><rect x="88" y="92" width="4" height="4"/><rect x="92" y="92" width="4" height="4"/><rect x="96" y="92" width="4" height="4"/><rect x="32" y="96" width="4" height="4"/><rect x="44" y="96" width="4" height="4"/><rect x="48" y="96" width="4" height="4"/><rect x="56" y="96" width="4" height="4"/><rect x="68" y="96" width="4" height="4"/><rect x="76" y="96" width="4" height="4"/><rect x="88" y="96" width="4" height="4"/><rect x="96" y="96" width="4" height="4"/><rect x="0" y="0" width="28" height="28"/><rect x="4" y="4" width="20" height="20" fill="#fff"/><rect x="8" y="8" width="12" height="12"/><rect x="72" y="0" width="28" height="28"/><rect x="76" y="4" width="20" height="20" fill="#fff"/><rect x="80" y="8" width="12" height="12"/><rect x="0" y="72" width="28" height="28"/><rect x="4" y="76" width="20" height="20" fill="#fff"/><rect x="8" y="80" width="12" height="12"/></svg></div>
+                <div class="pix-qr"><svg viewBox="0 0 100 100" fill="#2b1d16" role="img" aria-label="QR Code ilustrativo do Pix"><rect x="36" y="0" width="4" height="4"/><rect x="40" y="0" width="4" height="4"/><rect x="44" y="0" width="4" height="4"/><rect x="60" y="0" width="4" height="4"/><rect x="32" y="4" width="4" height="4"/><rect x="36" y="4" width="4" height="4"/><rect x="44" y="4" width="4" height="4"/><rect x="48" y="4" width="4" height="4"/><rect x="60" y="4" width="4" height="4"/><rect x="36" y="8" width="4" height="4"/><rect x="48" y="8" width="4" height="4"/><rect x="52" y="8" width="4" height="4"/><rect x="60" y="8" width="4" height="4"/><rect x="64" y="8" width="4" height="4"/><rect x="32" y="12" width="4" height="4"/><rect x="60" y="12" width="4" height="4"/><rect x="52" y="16" width="4" height="4"/><rect x="56" y="16" width="4" height="4"/><rect x="60" y="16" width="4" height="4"/><rect x="64" y="16" width="4" height="4"/><rect x="32" y="20" width="4" height="4"/><rect x="36" y="20" width="4" height="4"/><rect x="40" y="20" width="4" height="4"/><rect x="48" y="20" width="4" height="4"/><rect x="52" y="20" width="4" height="4"/><rect x="56" y="20" width="4" height="4"/><rect x="60" y="20" width="4" height="4"/><rect x="40" y="24" width="4" height="4"/><rect x="48" y="24" width="4" height="4"/><rect x="52" y="24" width="4" height="4"/><rect x="44" y="28" width="4" height="4"/><rect x="48" y="28" width="4" height="4"/><rect x="52" y="28" width="4" height="4"/><rect x="56" y="28" width="4" height="4"/><rect x="60" y="28" width="4" height="4"/><rect x="4" y="32" width="4" height="4"/><rect x="12" y="32" width="4" height="4"/><rect x="24" y="32" width="4" height="4"/><rect x="28" y="32" width="4" height="4"/><rect x="36" y="32" width="4" height="4"/><rect x="48" y="32" width="4" height="4"/><rect x="52" y="32" width="4" height="4"/><rect x="64" y="32" width="4" height="4"/><rect x="68" y="32" width="4" height="4"/><rect x="72" y="32" width="4" height="4"/><rect x="88" y="32" width="4" height="4"/><rect x="92" y="32" width="4" height="4"/><rect x="12" y="36" width="4" height="4"/><rect x="28" y="36" width="4" height="4"/><rect x="36" y="36" width="4" height="4"/><rect x="56" y="36" width="4" height="4"/><rect x="64" y="36" width="4" height="4"/><rect x="76" y="36" width="4" height="4"/><rect x="88" y="36" width="4" height="4"/><rect x="8" y="40" width="4" height="4"/><rect x="12" y="40" width="4" height="4"/><rect x="16" y="40" width="4" height="4"/><rect x="32" y="40" width="4" height="4"/><rect x="36" y="40" width="4" height="4"/><rect x="48" y="40" width="4" height="4"/><rect x="56" y="40" width="4" height="4"/><rect x="68" y="40" width="4" height="4"/><rect x="80" y="40" width="4" height="4"/><rect x="92" y="40" width="4" height="4"/><rect x="4" y="44" width="4" height="4"/><rect x="8" y="44" width="4" height="4"/><rect x="28" y="44" width="4" height="4"/><rect x="32" y="44" width="4" height="4"/><rect x="36" y="44" width="4" height="4"/><rect x="44" y="44" width="4" height="4"/><rect x="48" y="44" width="4" height="4"/><rect x="52" y="44" width="4" height="4"/><rect x="60" y="44" width="4" height="4"/><rect x="72" y="44" width="4" height="4"/><rect x="76" y="44" width="4" height="4"/><rect x="84" y="44" width="4" height="4"/><rect x="88" y="44" width="4" height="4"/><rect x="12" y="48" width="4" height="4"/><rect x="16" y="48" width="4" height="4"/><rect x="44" y="48" width="4" height="4"/><rect x="48" y="48" width="4" height="4"/><rect x="52" y="48" width="4" height="4"/><rect x="60" y="48" width="4" height="4"/><rect x="64" y="48" width="4" height="4"/><rect x="76" y="48" width="4" height="4"/><rect x="80" y="48" width="4" height="4"/><rect x="0" y="52" width="4" height="4"/><rect x="24" y="52" width="4" height="4"/><rect x="32" y="52" width="4" height="4"/><rect x="36" y="52" width="4" height="4"/><rect x="40" y="52" width="4" height="4"/><rect x="44" y="52" width="4" height="4"/><rect x="52" y="52" width="4" height="4"/><rect x="84" y="52" width="4" height="4"/><rect x="88" y="52" width="4" height="4"/><rect x="8" y="56" width="4" height="4"/><rect x="24" y="56" width="4" height="4"/><rect x="32" y="56" width="4" height="4"/><rect x="36" y="56" width="4" height="4"/><rect x="48" y="56" width="4" height="4"/><rect x="52" y="56" width="4" height="4"/><rect x="60" y="56" width="4" height="4"/><rect x="72" y="56" width="4" height="4"/><rect x="88" y="56" width="4" height="4"/><rect x="96" y="56" width="4" height="4"/><rect x="0" y="60" width="4" height="4"/><rect x="8" y="60" width="4" height="4"/><rect x="12" y="60" width="4" height="4"/><rect x="20" y="60" width="4" height="4"/><rect x="36" y="60" width="4" height="4"/><rect x="40" y="60" width="4" height="4"/><rect x="44" y="60" width="4" height="4"/><rect x="60" y="60" width="4" height="4"/><rect x="64" y="60" width="4" height="4"/><rect x="88" y="60" width="4" height="4"/><rect x="96" y="60" width="4" height="4"/><rect x="8" y="64" width="4" height="4"/><rect x="12" y="64" width="4" height="4"/><rect x="16" y="64" width="4" height="4"/><rect x="24" y="64" width="4" height="4"/><rect x="36" y="64" width="4" height="4"/><rect x="44" y="64" width="4" height="4"/><rect x="60" y="64" width="4" height="4"/><rect x="68" y="64" width="4" height="4"/><rect x="72" y="64" width="4" height="4"/><rect x="84" y="64" width="4" height="4"/><rect x="32" y="68" width="4" height="4"/><rect x="36" y="68" width="4" height="4"/><rect x="60" y="68" width="4" height="4"/><rect x="64" y="68" width="4" height="4"/><rect x="68" y="68" width="4" height="4"/><rect x="88" y="68" width="4" height="4"/><rect x="92" y="68" width="4" height="4"/><rect x="96" y="68" width="4" height="4"/><rect x="40" y="72" width="4" height="4"/><rect x="48" y="72" width="4" height="4"/><rect x="72" y="72" width="4" height="4"/><rect x="80" y="72" width="4" height="4"/><rect x="32" y="76" width="4" height="4"/><rect x="40" y="76" width="4" height="4"/><rect x="52" y="76" width="4" height="4"/><rect x="64" y="76" width="4" height="4"/><rect x="72" y="76" width="4" height="4"/><rect x="76" y="76" width="4" height="4"/><rect x="80" y="76" width="4" height="4"/><rect x="84" y="76" width="4" height="4"/><rect x="96" y="76" width="4" height="4"/><rect x="36" y="80" width="4" height="4"/><rect x="52" y="80" width="4" height="4"/><rect x="60" y="80" width="4" height="4"/><rect x="68" y="80" width="4" height="4"/><rect x="72" y="80" width="4" height="4"/><rect x="84" y="80" width="4" height="4"/><rect x="96" y="80" width="4" height="4"/><rect x="36" y="84" width="4" height="4"/><rect x="44" y="84" width="4" height="4"/><rect x="68" y="84" width="4" height="4"/><rect x="72" y="84" width="4" height="4"/><rect x="80" y="84" width="4" height="4"/><rect x="84" y="84" width="4" height="4"/><rect x="96" y="84" width="4" height="4"/><rect x="32" y="88" width="4" height="4"/><rect x="36" y="88" width="4" height="4"/><rect x="40" y="88" width="4" height="4"/><rect x="44" y="88" width="4" height="4"/><rect x="48" y="88" width="4" height="4"/><rect x="72" y="88" width="4" height="4"/><rect x="80" y="88" width="4" height="4"/><rect x="84" y="88" width="4" height="4"/><rect x="40" y="92" width="4" height="4"/><rect x="56" y="92" width="4" height="4"/><rect x="60" y="92" width="4" height="4"/><rect x="72" y="92" width="4" height="4"/><rect x="88" y="92" width="4" height="4"/><rect x="92" y="92" width="4" height="4"/><rect x="96" y="92" width="4" height="4"/><rect x="32" y="96" width="4" height="4"/><rect x="44" y="96" width="4" height="4"/><rect x="48" y="96" width="4" height="4"/><rect x="56" y="96" width="4" height="4"/><rect x="68" y="96" width="4" height="4"/><rect x="76" y="96" width="4" height="4"/><rect x="88" y="96" width="4" height="4"/><rect x="96" y="96" width="4" height="4"/><rect x="0" y="0" width="28" height="28"/><rect x="4" y="4" width="20" height="20" fill="#fff"/><rect x="8" y="8" width="12" height="12"/><rect x="72" y="0" width="28" height="28"/><rect x="76" y="4" width="20" height="20" fill="#fff"/><rect x="80" y="8" width="12" height="12"/><rect x="0" y="72" width="28" height="28"/><rect x="4" y="76" width="20" height="20" fill="#fff"/><rect x="8" y="80" width="12" height="12"/></svg></div>
                 <div class="pix-key-lbl">Chave Pix</div>
                 <div class="pix-key" id="pix-key">sinal@erikahair.exemplo</div>
                 <button class="pix-copy" id="btn-copy-pix" type="button">Copiar chave Pix</button>
